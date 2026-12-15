@@ -10,7 +10,7 @@ Below is a list of my publications. Details can be found in my research profiles
 
 <ins>**Journal articles**<ins>
 
-Chudziak, J., Lewandowski, M. (2026), 
+Chudziak, J., Lewandowski, M. (2026), [Biseparable representations of the Certainty Equivalents] (https://www.sciencedirect.com/science/article/pii/S0165489626000971?casa_token=ejVmEgeodTwAAAAA:mRdJHEOHi5MiZ0r-cR8zCg9nV_BF8_NArh2riM6jrk_p5nE5o5NN8ZN9CwJVsgQrlcY_g8NJhw), <br>**Mathematical Social Sciences**, vol. 144, pp. 102590.  
 
 Kalczynski, P., Lewandowski, M. (2025), [Individual and collective rationality in carpooling](https://www.sciencedirect.com/science/article/abs/pii/S0377221725008562),
 <br>**EUROPEAN JOURNAL OF OPERATIONAL RESEARCH**, vol. 331 (3), pp. 823-836. 
