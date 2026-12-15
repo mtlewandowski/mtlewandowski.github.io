@@ -32,7 +32,7 @@ joint work with [Łukasz Woźny](https://lwozny.github.io/)
 
 **Abstract** We define Dutch books for preferences over various domains: preferences over final asset positions, preferences over income levels, as well as their intersection (additive preferences). For each preference domain we characterize the no Dutch Book condition both in terms of preference axioms as well as pricing functionals. We also discuss Dutch Book free pricing.
 
-Manipulations of governmental academic journals’ ranking lists: the case of Poland
+[Manipulations of governmental academic journals’ ranking lists: the case of Poland]()
 
 joint work with Wojciech Charemza, Svetlana Makarova and Łukasz Woźny
 
