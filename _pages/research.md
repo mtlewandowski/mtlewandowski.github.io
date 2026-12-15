@@ -15,6 +15,8 @@ Chudziak, J., Lewandowski, M. (2026), [Biseparable representations of the Certai
 Kalczynski, P., Lewandowski, M. (2025), [Individual and collective rationality in carpooling](https://www.sciencedirect.com/science/article/abs/pii/S0377221725008562),
 <br>**EUROPEAN JOURNAL OF OPERATIONAL RESEARCH**, vol. 331 (3), pp. 823-836. 
 
+Franaszek, J., Lewandowski, M. (2025), [Consensus Seeking: How Juror Exclusion Shapes Strategic Incentives in the Borda Count](https://journals.pan.pl/Content/136750/mainFile.pdf), <br>**CENTRAL EUROPEAN JOURNAL OF ECONOMIC MODELLING AND ECONOMETRICS**, vol. 17. pp. 87-110.
+
 Charemza, W., Lewandowski, M., Woźny, Ł. (2024), [On journal rankings and researchers’ abilities](https://www.sciencedirect.com/science/article/pii/S1751157724000725),
 <br>**JOURNAL OF INFORMETRICS**, vol. 18 (3), pp. 101559,
 
