@@ -26,32 +26,11 @@ joint work with [Łukasz Woźny](https://lwozny.github.io/) and [Michał Jakubcz
 
 **Abstract:** We report results of an experiment decomposing the disparity between willingness-to-pay (WTA) and willingness-to-pay (WTP) into two leading motives: loss aversion and preference imprecision. Our experiment is based on a method developed in a related paper Lewandowski M., Woźny Ł., Jakubczyk M., *Loss aversion or preference imprecision? What drives the WTA-WTP disparity?*
 
-[Biseparable representations of the certainty equivalents](files/BiseparableCE.pdf) (submitted)
+[Dutch Books without Additivity. A New Foundation for Coherence under Uncertainty](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7536325)
 
-joint work with [Jacek Chudziak](https://www.researchgate.net/profile/Jacek-Chudziak)
+joint work with [Łukasz Woźny](https://lwozny.github.io/)
 
-**Abstract:** We consider the following biseparable representation of the certainty equivalent:
-$F(x, y; p) = u^{−1}(w(p)u(x) + (1 − w(p))u(y))$, where $(x, y; p)$ is the binary monetary
-prospect, u is the utility function, and w is the probability weighting function. We
-provide a simple set of axioms characterizing this form for all binary prospects as well
-as for the subset of binary prospects, called simple prospects, in which one of the two
-payoffs is fixed. We consider both the case of general w and the case of expected utility,
-where w is the identity function. We discuss the extent to which such models can be
-identified, the issue of extending these models to a larger number of payoffs, and draw
-conclusions for model testing.
-
-[Individual and collective rationality in carpooling](files/Carpoolinggame.pdf) forthcoming in **European Journal of Operational Research**
-
-joint work with [Pawel Kalczynki](https://scholar.google.com/citations?user=RfvpViEAAAAJ&hl=en)
-
-**Abstract:** We define carpooling as a coalition game and present a socially optimal solution that
-minimizes the overall cost of commuting and is stable and fair. Instead of transferring
-costs between players, individual rationality is achieved by appropriate composition
-and assignment of drivers within carpools. We develop a three-step solution procedure,
-where our final solution is based on the stable pre-nucleolus of the underlying game. The
-results of computational experiments show that our procedure guarantees substantial
-gains from carpooling. These gains increase with the number of commuters and are
-comparable to gains achieved by centralized systems, which ignore stability and fairness.
+**Abstract** We define Dutch books for preferences over various domains: preferences over final asset positions, preferences over income levels, as well as their intersection (additive preferences). For each preference domain we characterize the no Dutch Book condition both in terms of preference axioms as well as pricing functionals. We also discuss Dutch Book free pricing.
 
 [Analiza krytyczna metody weryfikacji wyników wyborów
 przedstawionej w (Kontek K., Weryfikacja wyniku drugiej tury
